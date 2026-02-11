@@ -1,0 +1,22 @@
+[
+  { "value": 1, "roman": "i", "prefix": "mono" },
+  { "value": 2, "roman": "ii", "prefix": "di" },
+  { "value": 3, "roman": "iii", "prefix": "tri" },
+  { "value": 4, "roman": "iv", "prefix": "tetra" },
+  { "value": 5, "roman": "v", "prefix": "penta" },
+  { "value": 6, "roman": "vi", "prefix": "hexa" },
+  { "value": 7, "roman": "vii", "prefix": "hepta" },
+  { "value": 8, "roman": "viii", "prefix": "octa" },
+  { "value": 9, "roman": "ix", "prefix": "nona" },
+  { "value": 10, "roman": "x", "prefix": "deca" },
+  { "value": 11, "roman": "xi", "prefix": "undeca" },
+  { "value": 12, "roman": "xii", "prefix": "dodeca" },
+  { "value": 13, "roman": "xiii", "prefix": "trideca" },
+  { "value": 14, "roman": "xiv", "prefix": "tetradeca" },
+  { "value": 15, "roman": "xv", "prefix": "pentadeca" },
+  { "value": 16, "roman": "xvi", "prefix": "hexadeca" },
+  { "value": 17, "roman": "xvii", "prefix": "heptadeca" },
+  { "value": 18, "roman": "xviii", "prefix": "octadeca" },
+  { "value": 19, "roman": "xix", "prefix": "nonadeca" },
+  { "value": 20, "roman": "xx", "prefix": "icosa" }
+]

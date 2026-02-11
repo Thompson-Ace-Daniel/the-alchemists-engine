@@ -1,0 +1,14 @@
+[
+  { "name": "Ammonium", "formula": "NH4", "charge": 1 },
+  { "name": "Hydroxide", "formula": "OH", "charge": -1 },
+  { "name": "Nitrate", "formula": "NO3", "charge": -1 },
+  { "name": "Nitrite", "formula": "NO2", "charge": -1 },
+  { "name": "Carbonate", "formula": "CO3", "charge": -2 },
+  { "name": "Bicarbonate", "formula": "HCO3", "charge": -1 },
+  { "name": "Sulfate", "formula": "SO4", "charge": -2 },
+  { "name": "Sulfite", "formula": "SO3", "charge": -2 },
+  { "name": "Phosphate", "formula": "PO4", "charge": -3 },
+  { "name": "Acetate", "formula": "C2H3O2", "charge": -1 },
+  { "name": "Chlorate", "formula": "ClO3", "charge": -1 },
+  { "name": "Perchlorate", "formula": "ClO4", "charge": -1 }
+]

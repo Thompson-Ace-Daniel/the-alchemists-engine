@@ -1,0 +1,199 @@
+[
+  {
+    "element": "hydrogen",
+    "symbol": "H",
+    "atomicNo": 1,
+    "atomicMass": 1.008,
+    "electronegativity": 2.2,
+    "anionSuffix": "hydride",
+    "acidicName": "hydrochloric",
+    "commonValence": [1, -1]
+  },
+  {
+    "element": "helium",
+    "symbol": "He",
+    "atomicNo": 2,
+    "atomicMass": 4.003,
+    "electronegativity": null,
+    "anionSuffix": null,
+    "acidicName": null,
+    "commonValence": [0]
+  },
+  {
+    "element": "lithium",
+    "symbol": "Li",
+    "atomicNo": 3,
+    "atomicMass": 6.941,
+    "electronegativity": 0.98,
+    "anionSuffix": null,
+    "acidicName": null,
+    "commonValence": [1]
+  },
+  {
+    "element": "beryllium",
+    "symbol": "Be",
+    "atomicNo": 4,
+    "atomicMass": 9.012,
+    "electronegativity": 1.57,
+    "anionSuffix": null,
+    "acidicName": null,
+    "commonValence": [2]
+  },
+  {
+    "element": "boron",
+    "symbol": "B",
+    "atomicNo": 5,
+    "atomicMass": 10.81,
+    "electronegativity": 2.04,
+    "anionSuffix": "boride",
+    "oxoanion": "borate",
+    "commonValence": [3]
+  },
+  {
+    "element": "carbon",
+    "symbol": "C",
+    "atomicNo": 6,
+    "atomicMass": 12.011,
+    "electronegativity": 2.55,
+    "anionSuffix": "carbide",
+    "oxoanion": "carbonate",
+    "acidicName": "carbonic",
+    "commonValence": [4, -4]
+  },
+  {
+    "element": "nitrogen",
+    "symbol": "N",
+    "atomicNo": 7,
+    "atomicMass": 14.007,
+    "electronegativity": 3.04,
+    "anionSuffix": "nitride",
+    "oxoanion": "nitrate",
+    "acidicName": "nitric",
+    "commonValence": [-3, 3, 5]
+  },
+  {
+    "element": "oxygen",
+    "symbol": "O",
+    "atomicNo": 8,
+    "atomicMass": 15.999,
+    "electronegativity": 3.44,
+    "anionSuffix": "oxide",
+    "oxoanion": null,
+    "commonValence": [-2]
+  },
+  {
+    "element": "fluorine",
+    "symbol": "F",
+    "atomicNo": 9,
+    "atomicMass": 18.998,
+    "electronegativity": 3.98,
+    "anionSuffix": "fluoride",
+    "acidicName": "hydrofluoric",
+    "commonValence": [-1]
+  },
+  {
+    "element": "neon",
+    "symbol": "Ne",
+    "atomicNo": 10,
+    "atomicMass": 20.18,
+    "electronegativity": null,
+    "anionSuffix": null,
+    "commonValence": [0]
+  },
+  {
+    "element": "sodium",
+    "symbol": "Na",
+    "atomicNo": 11,
+    "atomicMass": 22.99,
+    "electronegativity": 0.93,
+    "anionSuffix": null,
+    "commonValence": [1]
+  },
+  {
+    "element": "magnesium",
+    "symbol": "Mg",
+    "atomicNo": 12,
+    "atomicMass": 24.305,
+    "electronegativity": 1.31,
+    "anionSuffix": null,
+    "commonValence": [2]
+  },
+  {
+    "element": "aluminium",
+    "symbol": "Al",
+    "atomicNo": 13,
+    "atomicMass": 26.982,
+    "electronegativity": 1.61,
+    "anionSuffix": null,
+    "oxoanion": "aluminate",
+    "commonValence": [3]
+  },
+  {
+    "element": "silicon",
+    "symbol": "Si",
+    "atomicNo": 14,
+    "atomicMass": 28.085,
+    "electronegativity": 1.9,
+    "anionSuffix": "silicide",
+    "oxoanion": "silicate",
+    "acidicName": "silicic",
+    "commonValence": [4]
+  },
+  {
+    "element": "phosphorus",
+    "symbol": "P",
+    "atomicNo": 15,
+    "atomicMass": 30.974,
+    "electronegativity": 2.19,
+    "anionSuffix": "phosphide",
+    "oxoanion": "phosphate",
+    "acidicName": "phosphoric",
+    "commonValence": [-3, 3, 5]
+  },
+  {
+    "element": "sulfur",
+    "symbol": "S",
+    "atomicNo": 16,
+    "atomicMass": 32.06,
+    "electronegativity": 2.58,
+    "anionSuffix": "sulfide",
+    "oxoanion": "sulfate",
+    "acidicName": "sulfuric",
+    "commonValence": [-2, 4, 6]
+  },
+  {
+    "element": "chlorine",
+    "symbol": "Cl",
+    "atomicNo": 17,
+    "atomicMass": 35.45,
+    "electronegativity": 3.16,
+    "anionSuffix": "chloride",
+    "oxoanion": "chlorate",
+    "acidicName": "hydrochloric",
+    "commonValence": [-1, 1, 3, 5, 7]
+  },
+  {
+    "element": "argon",
+    "symbol": "Ar",
+    "atomicNo": 18,
+    "atomicMass": 39.948,
+    "electronegativity": null,
+    "commonValence": [0]
+  },
+  {
+    "element": "potassium",
+    "symbol": "K",
+    "atomicNo": 19,
+    "atomicMass": 39.098,
+    "electronegativity": 0.82,
+    "commonValence": [1]
+  },
+  {
+    "element": "calcium",
+    "symbol": "Ca",
+    "atomicNo": 20,
+    "atomicMass": 40.078,
+    "electronegativity": 1.0,
+    "commonValence": [2]
+  }
+]
